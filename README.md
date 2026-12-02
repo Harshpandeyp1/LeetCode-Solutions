@@ -4,7 +4,7 @@ A curated collection of my personal [LeetCode](https://leetcode.com/) problem so
 
 --
 
-## 📂 Repository Structure..
+## 📂 Repository Structure.
 
 The repository is structured pattern-by-pattern to streamline revision and highlight core algorithmic concepts:
 
